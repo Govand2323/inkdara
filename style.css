@@ -36,4 +36,14 @@ article h2{font-size:2rem}
 [dir=rtl] :is(h1,h2,.kicker){letter-spacing:0;font-family:inherit;line-height:1.3;font-weight:700}
 [dir=rtl] em{font-style:normal}
 @media(max-width:780px){.hero,.shelf{grid-template-columns:1fr;gap:2rem}.hero{padding-block:3rem}.shelf{margin-bottom:3rem}header,nav,footer{gap:1rem}.logo{width:100%}figure{width:min(100%,520px);margin:auto}}
-
+@media print{
+  header nav,footer,figure,.action{display:none}
+  body{background:white;font:11pt/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:black}
+  header,article,.shelf,.hero{padding:.35cm 0;width:100%;max-width:none}
+  .hero,.shelf{display:block}
+  .shelf section{padding:0}
+  article h1,h1{font-size:22pt}
+  article h2,h2{font-size:14pt;break-after:avoid;margin-top:.65em}
+  p{orphans:3;widows:3;margin-bottom:.45em}
+  a{color:inherit}
+}
